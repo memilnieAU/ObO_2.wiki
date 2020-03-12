@@ -1,3 +1,6 @@
+https://medium.com/@franklyndejesusmejia/close-a-window-from-viewmodel-using-wpf-and-mvvm-pattern-277ec7ef1805
+
+
 using System;
 using System.Collections.Generic;
 using System.Linq;
